@@ -1,5 +1,5 @@
 # About
-This is an implementation of https://web.mit.edu/hongning/www/blog/2026/flashattention-attention-distillation/, a 3-line Attention Distillation.
+This is an implementation of https://web.mit.edu/hongning/www/blog/2026/flashattention-attention-distillation/, a derivation of 3-line Attention Distillation built on existing attention kernels.
 
 
 # Attention KL gradient check
@@ -27,4 +27,4 @@ python -m pip install --no-build-isolation 'flash-attn>=2,<3'
 python test_attention_kl.py
 ```
 
-The code was generated together with GPT 6.2 Astra.
+The code was generated together with GPT 6.2 Astra. I take responsibility for all code.
