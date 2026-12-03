@@ -4,6 +4,7 @@ This is an implementation of https://web.mit.edu/hongning/www/blog/2026/flashatt
 
 # Attention KL gradient check
 
+Quick verification of Forward and Reverse KL implementation with FlashAttention against the naive implementation.
 
 ## CPU setup
 
@@ -21,6 +22,7 @@ python test_attention_kl.py
 ## CUDA setup
 
 The script uses FlashAttention-2 whenever PyTorch detects CUDA.
+
 ```sh
 python -m pip install setuptools wheel packaging psutil ninja
 python -m pip install --no-build-isolation 'flash-attn>=2,<3'
